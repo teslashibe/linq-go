@@ -3,8 +3,8 @@ package linqmcp
 import (
 	"errors"
 
-	"github.com/teslashibe/mcptool"
 	linq "github.com/teslashibe/linq-go"
+	"github.com/teslashibe/mcptool"
 )
 
 // wrapErr converts a linq client error into a structured mcptool.Error using

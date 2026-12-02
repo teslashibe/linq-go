@@ -3,8 +3,8 @@ package linqmcp
 import (
 	"context"
 
-	"github.com/teslashibe/mcptool"
 	linq "github.com/teslashibe/linq-go"
+	"github.com/teslashibe/mcptool"
 )
 
 // SendMessageInput texts the client's configured recipient. There is no
