@@ -3,15 +3,15 @@ package linq
 // Part is one message part. Only text and link parts are modeled here; a link
 // part must be the only part in a message (Linq rule).
 type Part struct {
-	Type  string `json:"type"`            // "text" or "link"
-	Value string `json:"value"`           // text content or URL
+	Type  string `json:"type"`  // "text" or "link"
+	Value string `json:"value"` // text content or URL
 }
 
 // messageContent is the nested "message" object in send requests.
 type messageContent struct {
-	Parts            []Part  `json:"parts"`
-	IdempotencyKey   string  `json:"idempotency_key,omitempty"`
-	PreferredService string  `json:"preferred_service,omitempty"` // iMessage|SMS|RCS
+	Parts            []Part   `json:"parts"`
+	IdempotencyKey   string   `json:"idempotency_key,omitempty"`
+	PreferredService string   `json:"preferred_service,omitempty"` // iMessage|SMS|RCS
 	ReplyTo          *replyTo `json:"reply_to,omitempty"`
 }
 
